@@ -1,0 +1,26 @@
+# Welcome message
+print("Hello! I am Student Helper Bot.")
+print("What is your name? : ")
+
+# Get user name
+name = input()
+
+# Greeting user
+print(f"Welcome, {name}!")
+
+# Ask favourite subject
+print("What is your favourite subject? (HTML/Python/Java) : ")
+subject = input().lower()
+
+# Respond based on subject
+if subject == "html":
+    print("HTML is great for creating webpages!")
+elif subject == "python":
+    print("Python is easy and powerful for programming.")
+elif subject == "java":
+    print("Java is widely used for software development.")
+else:
+    print("That sounds like an interesting subject!")
+
+# Ending message
+print(f"Thank you for chatting, {name}. Have a great day!")
